@@ -11,7 +11,7 @@ license = "AGPL-3.0-or-later"
 crate-type = ["cdylib", "lib"]
 
 [dependencies]
-jiff = "0.2"
+jiff = "1.1"
 samp = { git = "https://github.com/NullSablex/rust-samp.git", tag = "v3.0.0" }
 
 [package.metadata.samp]
